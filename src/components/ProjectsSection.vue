@@ -23,10 +23,10 @@ const projects = [
   },
   {
     name: 'Central de Cotações',
-    role: 'Projeto acadêmico',
+    role: 'Desenvolvimento full stack',
     description:
-      'Painel que integra APIs de câmbio e cripto com o Airtable, consolidando cotações em tempo real num só lugar.',
-    stack: ['Node.js', 'Express', 'EJS', 'Airtable'],
+      'Painel que integra APIs de câmbio e cripto, consolidando cotações em tempo real em um só lugar.',
+    stack: ['Node.js', 'Express', 'EJS'],
     repo: 'https://github.com/nakamuragoes/central-cotacoes',
   },
 ]
