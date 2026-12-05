@@ -72,6 +72,9 @@ const facts = [
   color: var(--text-dim);
   font-size: 16px;
   margin: 0 0 18px;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 .about-text strong {
