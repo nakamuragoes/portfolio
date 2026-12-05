@@ -2,11 +2,11 @@
 const groups = [
   {
     title: 'Back-end',
-    items: ['PHP', 'Laravel', 'Livewire', 'SQL', 'MySQL', 'REST APIs'],
+    items: ['PHP', 'Laravel', 'Livewire', 'MySQL', 'REST APIs'],
   },
   {
     title: 'Front-end',
-    items: ['JavaScript', 'Vue.js', 'React', 'Quasar', 'Inertia.js', 'Tailwind CSS'],
+    items: ['JavaScript', 'TypeScript', 'Vue.js', 'React', 'Quasar', 'Inertia.js', 'Tailwind CSS'],
   },
   {
     title: 'Ferramentas',
