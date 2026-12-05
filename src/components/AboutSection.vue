@@ -1,0 +1,98 @@
+<script setup>
+const facts = [
+  { label: 'Foco', value: 'Laravel & Vue.js' },
+  { label: 'Área', value: 'Sistemas de gestão & SaaS' },
+  { label: 'Abordagem', value: 'Código limpo e pragmático' },
+]
+</script>
+
+<template>
+  <section id="sobre" class="section">
+    <div class="container">
+      <span class="section-label">Sobre mim</span>
+      <h2 class="section-title">Quem escreve o código</h2>
+      <p class="section-sub">
+        Um pouco sobre como eu trabalho e no que eu foco no dia a dia.
+      </p>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            Sou desenvolvedor full stack com foco no ecossistema
+            <strong>Laravel</strong> e <strong>Vue.js</strong>. Já trabalhei em
+            sistemas de gestão de RH e folha de pagamento, plataformas de
+            recrutamento internacional e SaaS para pequenas empresas —
+            sempre cuidando tanto do back-end quanto da experiência de quem
+            usa a aplicação.
+          </p>
+          <p>
+            Gosto de projetos que exigem organizar regras de negócio
+            complexas em código simples de manter, e de colaborar em
+            projetos open source quando a oportunidade aparece.
+          </p>
+        </div>
+
+        <div class="about-facts">
+          <div v-for="fact in facts" :key="fact.label" class="fact-card">
+            <span class="fact-label">{{ fact.label }}</span>
+            <span class="fact-value">{{ fact.value }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.about-text p {
+  color: var(--text-dim);
+  font-size: 16px;
+  margin: 0 0 18px;
+}
+
+.about-text strong {
+  color: var(--text);
+}
+
+.about-facts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fact-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fact-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-faint);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.fact-value {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+@media (max-width: 760px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
