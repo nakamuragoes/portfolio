@@ -26,7 +26,9 @@ function closeMenu() {
 <template>
   <header class="header" :class="{ 'is-scrolled': scrolled }">
     <div class="container header-inner">
-      <a href="#" class="logo">AN<span>.</span></a>
+      <a href="#" class="logo">
+        <span class="logo-badge">AN</span>
+      </a>
 
       <nav class="nav-desktop">
         <a v-for="link in links" :key="link.href" :href="link.href">{{ link.label }}</a>
@@ -70,14 +72,29 @@ function closeMenu() {
 }
 
 .logo {
-  font-family: var(--font-mono);
-  font-weight: 700;
-  font-size: 18px;
-  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
 }
 
-.logo span {
-  color: var(--accent);
+.logo-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: linear-gradient(145deg, var(--accent), var(--accent-strong));
+  color: #06241a;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.logo:hover .logo-badge {
+  transform: rotate(-6deg) scale(1.05);
+  box-shadow: 0 8px 20px -6px var(--accent-strong);
 }
 
 .nav-desktop {
