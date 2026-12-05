@@ -20,6 +20,10 @@ function onMouseMove(e) {
     <div class="hero-glow" aria-hidden="true"></div>
 
     <div class="container hero-inner">
+      <div class="hero-avatar" v-reveal>
+        <AvatarPhoto />
+      </div>
+
       <div class="hero-text">
         <p class="hero-greeting" v-reveal>Olá, eu sou</p>
         <h1 class="hero-name" v-reveal style="transition-delay: 60ms">Anderson Nakamura</h1>
@@ -41,10 +45,6 @@ function onMouseMove(e) {
         <div class="hero-stack" v-reveal style="transition-delay: 300ms">
           <span v-for="tech in stack" :key="tech" class="stack-pill">{{ tech }}</span>
         </div>
-      </div>
-
-      <div class="hero-avatar" v-reveal style="transition-delay: 120ms">
-        <AvatarPhoto />
       </div>
     </div>
   </section>
@@ -194,7 +194,7 @@ function onMouseMove(e) {
 
 @media (max-width: 900px) {
   .hero-inner {
-    flex-direction: column-reverse;
+    flex-direction: column;
     text-align: center;
   }
   .hero-actions,
