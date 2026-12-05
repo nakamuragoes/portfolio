@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import avatarUrl from '../assets/avatar.webp'
+import avatarUrl from '../assets/avatar.jpg'
 
 const loadError = ref(false)
 </script>
