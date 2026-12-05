@@ -8,15 +8,17 @@ const loadError = ref(false)
 <template>
   <div class="avatar">
     <div class="avatar-ring"></div>
-    <img
-      v-if="avatarUrl && !loadError"
-      :src="avatarUrl"
-      alt="Foto de Anderson Nakamura"
-      class="avatar-img"
-      @error="loadError = true"
-    />
-    <div v-else class="avatar-placeholder">
-      <span>AN</span>
+    <div class="avatar-mask">
+      <img
+        v-if="avatarUrl && !loadError"
+        :src="avatarUrl"
+        alt="Foto de Anderson Nakamura"
+        class="avatar-img"
+        @error="loadError = true"
+      />
+      <div v-else class="avatar-placeholder">
+        <span>AN</span>
+      </div>
     </div>
   </div>
 </template>
@@ -44,17 +46,31 @@ const loadError = ref(false)
   opacity: 0.55;
 }
 
-.avatar-img,
-.avatar-placeholder {
+.avatar-mask {
   position: relative;
   width: 100%;
   height: 100%;
   border-radius: 50%;
-  object-fit: cover;
+  overflow: hidden;
   border: 4px solid var(--bg);
+  background: var(--surface);
+}
+
+.avatar-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 84%;
+  height: 84%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 30%;
 }
 
 .avatar-placeholder {
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
