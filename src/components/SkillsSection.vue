@@ -18,14 +18,20 @@ const groups = [
 <template>
   <section id="skills" class="section">
     <div class="container">
-      <span class="section-label">Skills</span>
-      <h2 class="section-title">Tecnologias que uso</h2>
-      <p class="section-sub">
+      <span class="section-label" v-reveal>Skills</span>
+      <h2 class="section-title" v-reveal style="transition-delay: 60ms">Tecnologias que uso</h2>
+      <p class="section-sub" v-reveal style="transition-delay: 100ms">
         Ferramentas e linguagens que fazem parte do meu dia a dia.
       </p>
 
       <div class="skills-grid">
-        <div v-for="group in groups" :key="group.title" class="skills-group">
+        <div
+          v-for="(group, i) in groups"
+          :key="group.title"
+          class="skills-group"
+          v-reveal
+          :style="{ transitionDelay: `${i * 100}ms` }"
+        >
           <h3>{{ group.title }}</h3>
           <ul>
             <li v-for="item in group.items" :key="item">{{ item }}</li>

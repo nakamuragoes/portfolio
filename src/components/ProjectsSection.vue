@@ -27,14 +27,20 @@ const projects = [
 <template>
   <section id="projetos" class="section">
     <div class="container">
-      <span class="section-label">Projetos</span>
-      <h2 class="section-title">O que eu venho construindo</h2>
-      <p class="section-sub">
+      <span class="section-label" v-reveal>Projetos</span>
+      <h2 class="section-title" v-reveal style="transition-delay: 60ms">O que eu venho construindo</h2>
+      <p class="section-sub" v-reveal style="transition-delay: 100ms">
         Uma seleção de projetos em que trabalhei, do zero ou em colaboração.
       </p>
 
       <div class="projects-grid">
-        <article v-for="project in projects" :key="project.name" class="project-card">
+        <article
+          v-for="(project, i) in projects"
+          :key="project.name"
+          class="project-card"
+          v-reveal
+          :style="{ transitionDelay: `${i * 100}ms` }"
+        >
           <div class="project-head">
             <h3>{{ project.name }}</h3>
             <span class="project-role">{{ project.role }}</span>

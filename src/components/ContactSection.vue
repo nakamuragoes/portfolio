@@ -6,14 +6,14 @@ const github = 'https://github.com/nakamuragoes'
 <template>
   <section id="contato" class="section">
     <div class="container contact-inner">
-      <span class="section-label">Contato</span>
-      <h2 class="section-title">Vamos conversar?</h2>
-      <p class="section-sub">
+      <span class="section-label" v-reveal>Contato</span>
+      <h2 class="section-title" v-reveal style="transition-delay: 60ms">Vamos conversar?</h2>
+      <p class="section-sub" v-reveal style="transition-delay: 100ms">
         Estou aberto a novas oportunidades e colaborações. Me manda uma
         mensagem.
       </p>
 
-      <div class="contact-actions">
+      <div class="contact-actions" v-reveal style="transition-delay: 160ms">
         <a :href="`mailto:${email}`" class="btn btn-primary">{{ email }}</a>
         <a :href="github" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
       </div>

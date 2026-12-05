@@ -9,14 +9,14 @@ const facts = [
 <template>
   <section id="sobre" class="section">
     <div class="container">
-      <span class="section-label">Sobre mim</span>
-      <h2 class="section-title">Quem escreve o código</h2>
-      <p class="section-sub">
+      <span class="section-label" v-reveal>Sobre mim</span>
+      <h2 class="section-title" v-reveal style="transition-delay: 60ms">Quem escreve o código</h2>
+      <p class="section-sub" v-reveal style="transition-delay: 100ms">
         Um pouco sobre como eu trabalho e no que eu foco no dia a dia.
       </p>
 
       <div class="about-grid">
-        <div class="about-text">
+        <div class="about-text" v-reveal>
           <p>
             Sou desenvolvedor full stack com foco no ecossistema
             <strong>Laravel</strong> e <strong>Vue.js</strong>. Já trabalhei em
@@ -33,7 +33,13 @@ const facts = [
         </div>
 
         <div class="about-facts">
-          <div v-for="fact in facts" :key="fact.label" class="fact-card">
+          <div
+            v-for="(fact, i) in facts"
+            :key="fact.label"
+            class="fact-card"
+            v-reveal
+            :style="{ transitionDelay: `${i * 90}ms` }"
+          >
             <span class="fact-label">{{ fact.label }}</span>
             <span class="fact-value">{{ fact.value }}</span>
           </div>
@@ -75,6 +81,13 @@ const facts = [
   display: flex;
   flex-direction: column;
   gap: 4px;
+  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+}
+
+.fact-card:hover {
+  transform: translateX(4px);
+  border-color: var(--accent);
+  background: var(--surface-hover);
 }
 
 .fact-label {
