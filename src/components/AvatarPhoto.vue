@@ -1,6 +1,6 @@
 <script setup>
 import { ref } from 'vue'
-import avatarUrl from '../assets/avatar.jpg'
+import avatarUrl from '../assets/avatar.webp'
 
 const loadError = ref(false)
 </script>
@@ -26,8 +26,8 @@ const loadError = ref(false)
 <style scoped>
 .avatar {
   position: relative;
-  width: 260px;
-  height: 260px;
+  width: 320px;
+  height: 320px;
   flex-shrink: 0;
 }
 
@@ -60,12 +60,12 @@ const loadError = ref(false)
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 84%;
-  height: 84%;
+  width: 94%;
+  height: 94%;
   transform: translate(-50%, -50%);
   border-radius: 50%;
   object-fit: cover;
-  object-position: center 30%;
+  object-position: center 25%;
 }
 
 .avatar-placeholder {
@@ -90,8 +90,8 @@ const loadError = ref(false)
 
 @media (max-width: 760px) {
   .avatar {
-    width: 180px;
-    height: 180px;
+    width: 220px;
+    height: 220px;
   }
   .avatar-placeholder {
     font-size: 40px;
