@@ -33,6 +33,14 @@ const facts = [
             complexas em código simples de manter, e de colaborar em
             projetos open source quando a oportunidade aparece.
           </p>
+          <p>
+            Antes de migrar pra programação, há 3 anos, passei boa parte da
+            carreira em infraestrutura crítica — data centers, redes,
+            automação bancária (Bradesco e Santander), ATMs, redes de
+            satélite, sistemas de energia (nobreaks) e suporte técnico.
+            Essa vivência me deu uma visão sólida de como sistemas
+            funcionam na prática, do hardware ao software.
+          </p>
         </div>
 
         <div class="about-facts">
