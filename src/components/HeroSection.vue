@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import AvatarPhoto from './AvatarPhoto.vue'
 
-const stack = ['Laravel', 'PHP', 'JavaScript', 'TypeScript', 'Vue.js', 'React']
+const stack = ['Laravel', 'PHP', 'JavaScript', 'TypeScript', 'Vue.js', 'React', 'Tailwind CSS']
 const heroRef = ref(null)
 
 function onMouseMove(e) {
