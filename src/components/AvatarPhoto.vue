@@ -1,10 +1,7 @@
 <script setup>
 import { ref } from 'vue'
+import avatarUrl from '../assets/avatar.jpg'
 
-// Pra usar sua foto: coloque o arquivo em src/assets/avatar.jpg (ou .png)
-// e troque a linha abaixo por:
-//   import avatarUrl from '../assets/avatar.jpg'
-const avatarUrl = null
 const loadError = ref(false)
 </script>
 
