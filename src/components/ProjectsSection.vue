@@ -25,7 +25,7 @@ const projects = [
     name: 'Central de Cotações',
     role: 'Desenvolvimento full stack',
     description:
-      'Painel que integra APIs de câmbio e cripto, consolidando cotações em tempo real em um só lugar.',
+      'Painel que integra APIs de câmbio e cripto, consolidando cotações em tempo real em um só lugar, construído com Node.js e Express.',
     stack: ['Node.js', 'Express', 'EJS'],
     repo: 'https://github.com/nakamuragoes/central-cotacoes',
   },
