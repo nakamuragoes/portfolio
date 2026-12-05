@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import AvatarPhoto from './AvatarPhoto.vue'
 
-const stack = ['Laravel', 'PHP', 'JavaScript', 'Vue.js', 'React', 'SQL']
+const stack = ['Laravel', 'PHP', 'JavaScript', 'TypeScript', 'Vue.js', 'React']
 const heroRef = ref(null)
 
 function onMouseMove(e) {
@@ -33,8 +33,8 @@ function onMouseMove(e) {
         <p class="hero-desc" v-reveal style="transition-delay: 180ms">
           Construo aplicações completas do zero — da engenharia do sistema
           ao produto final — com <strong>Laravel</strong>, <strong>PHP</strong>,
-          <strong>JavaScript</strong>, <strong>Vue.js</strong>,
-          <strong>React</strong> e <strong>SQL</strong>, sempre com foco em
+          <strong>JavaScript</strong>, <strong>TypeScript</strong>,
+          <strong>Vue.js</strong> e <strong>React</strong>, sempre com foco em
           código limpo e experiência de uso.
         </p>
 
