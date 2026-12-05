@@ -1,8 +1,8 @@
 <script setup>
 const facts = [
-  { label: 'Foco', value: 'Laravel & Vue.js' },
+  { label: 'Foco', value: 'Full stack: Laravel, Vue.js & React' },
   { label: 'Área', value: 'Sistemas de gestão & SaaS' },
-  { label: 'Abordagem', value: 'Código limpo e pragmático' },
+  { label: 'Abordagem', value: 'Da engenharia do sistema ao produto final' },
 ]
 </script>
 
@@ -18,12 +18,15 @@ const facts = [
       <div class="about-grid">
         <div class="about-text" v-reveal>
           <p>
-            Sou desenvolvedor full stack com foco no ecossistema
-            <strong>Laravel</strong> e <strong>Vue.js</strong>. Já trabalhei em
-            sistemas de gestão de RH e folha de pagamento, plataformas de
-            recrutamento internacional e SaaS para pequenas empresas —
-            sempre cuidando tanto do back-end quanto da experiência de quem
-            usa a aplicação.
+            Sou desenvolvedor full stack e construo aplicações completas do
+            zero — da engenharia do sistema (modelagem de dados, regras de
+            negócio, arquitetura) até a interface final. Trabalho
+            principalmente com <strong>Laravel</strong> e <strong>PHP</strong>
+            no back-end, e <strong>JavaScript</strong>, <strong>Vue.js</strong>
+            e <strong>React</strong> no front-end, com <strong>SQL</strong>
+            no dia a dia. Já trabalhei em sistemas de gestão de RH e folha
+            de pagamento, plataformas de recrutamento internacional e SaaS
+            para pequenas empresas.
           </p>
           <p>
             Gosto de projetos que exigem organizar regras de negócio

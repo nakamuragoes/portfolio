@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import AvatarPhoto from './AvatarPhoto.vue'
 
-const stack = ['Laravel', 'Vue.js', 'Livewire', 'Inertia', 'MySQL', 'Tailwind']
+const stack = ['Laravel', 'PHP', 'JavaScript', 'Vue.js', 'React', 'SQL']
 const heroRef = ref(null)
 
 function onMouseMove(e) {
@@ -31,10 +31,11 @@ function onMouseMove(e) {
           Desenvolvedor <span class="highlight">Full Stack</span>
         </h2>
         <p class="hero-desc" v-reveal style="transition-delay: 180ms">
-          Construo aplicações web completas com <strong>Laravel</strong> e
-          <strong>Vue.js</strong> — de sistemas de gestão corporativa a
-          plataformas de recrutamento, sempre com foco em código limpo e
-          experiência de uso.
+          Construo aplicações completas do zero — da engenharia do sistema
+          ao produto final — com <strong>Laravel</strong>, <strong>PHP</strong>,
+          <strong>JavaScript</strong>, <strong>Vue.js</strong>,
+          <strong>React</strong> e <strong>SQL</strong>, sempre com foco em
+          código limpo e experiência de uso.
         </p>
 
         <div class="hero-actions" v-reveal style="transition-delay: 240ms">
