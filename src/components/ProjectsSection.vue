@@ -21,6 +21,14 @@ const projects = [
       'Sistema de gestão escolar open source, contribuindo com features e correções junto à comunidade do projeto.',
     stack: ['Laravel', 'Vue.js', 'Inertia'],
   },
+  {
+    name: 'Central de Cotações',
+    role: 'Projeto acadêmico',
+    description:
+      'Painel que integra APIs de câmbio e cripto com o Airtable, consolidando cotações em tempo real num só lugar.',
+    stack: ['Node.js', 'Express', 'EJS', 'Airtable'],
+    repo: 'https://github.com/nakamuragoes/central-cotacoes',
+  },
 ]
 </script>
 
@@ -49,6 +57,15 @@ const projects = [
           <div class="project-stack">
             <span v-for="tech in project.stack" :key="tech">{{ tech }}</span>
           </div>
+          <a
+            v-if="project.repo"
+            :href="project.repo"
+            target="_blank"
+            rel="noopener"
+            class="project-repo"
+          >
+            Ver repositório ↗
+          </a>
         </article>
       </div>
     </div>
@@ -111,6 +128,17 @@ const projects = [
   border: 1px solid var(--border);
   padding: 4px 10px;
   border-radius: 999px;
+}
+
+.project-repo {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+.project-repo:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 920px) {
