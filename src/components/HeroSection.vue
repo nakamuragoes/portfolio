@@ -205,6 +205,7 @@ function onMouseMove(e) {
   .hero-desc {
     margin-left: auto;
     margin-right: auto;
+    text-align: left;
   }
 }
 
